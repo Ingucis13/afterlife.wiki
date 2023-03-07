@@ -1,4 +1,4 @@
-Afterlife to izometryczna gra o przetrwaniu w świecie postapokaliptycznym.
+"Afterlife" to izometryczna gra o przetrwaniu w świecie postapokaliptycznym.
  Nadeszła zima nuklearna, wszystkie zasoby są na wagę złota a schować się możesz tylko w bunkerach znajdujących się głęboko pod ziemią.
 Nie masz innego wyboru, żeby przetrwać musisz znaleźć  zasoby i wyżywienie w jednym z takich bunkerów. Eksploruj to miejsce i być może uda ci się odnaleźć cenne łupy, w przeciwnym wypadku ... no cóż, możliwe że to ty staniesz się zasobem dla mieszkańców lokalnych. 
 
